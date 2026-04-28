@@ -1,0 +1,800 @@
+{
+  "generated_at": "2026-03-01T23:36:00.343573+00:00",
+  "source": "sales_data.csv",
+  "row_count": 2500,
+  "date_range": {
+    "min": "2022-01-01",
+    "max": "2028-11-04"
+  },
+  "sales": {
+    "overall": {
+      "total": 1383220.0,
+      "mean": 553.288,
+      "median": 552.5,
+      "min": 100.0,
+      "max": 999.0
+    },
+    "by_month": [
+      {
+        "__month": "2022-01",
+        "sales": 18470
+      },
+      {
+        "__month": "2022-02",
+        "sales": 15208
+      },
+      {
+        "__month": "2022-03",
+        "sales": 14590
+      },
+      {
+        "__month": "2022-04",
+        "sales": 13376
+      },
+      {
+        "__month": "2022-05",
+        "sales": 16215
+      },
+      {
+        "__month": "2022-06",
+        "sales": 16218
+      },
+      {
+        "__month": "2022-07",
+        "sales": 18757
+      },
+      {
+        "__month": "2022-08",
+        "sales": 17892
+      },
+      {
+        "__month": "2022-09",
+        "sales": 18070
+      },
+      {
+        "__month": "2022-10",
+        "sales": 15989
+      },
+      {
+        "__month": "2022-11",
+        "sales": 16605
+      },
+      {
+        "__month": "2022-12",
+        "sales": 19267
+      },
+      {
+        "__month": "2023-01",
+        "sales": 16754
+      },
+      {
+        "__month": "2023-02",
+        "sales": 14140
+      },
+      {
+        "__month": "2023-03",
+        "sales": 15192
+      },
+      {
+        "__month": "2023-04",
+        "sales": 17540
+      },
+      {
+        "__month": "2023-05",
+        "sales": 18168
+      },
+      {
+        "__month": "2023-06",
+        "sales": 16302
+      },
+      {
+        "__month": "2023-07",
+        "sales": 15897
+      },
+      {
+        "__month": "2023-08",
+        "sales": 19093
+      },
+      {
+        "__month": "2023-09",
+        "sales": 16469
+      },
+      {
+        "__month": "2023-10",
+        "sales": 18256
+      },
+      {
+        "__month": "2023-11",
+        "sales": 15413
+      },
+      {
+        "__month": "2023-12",
+        "sales": 19035
+      },
+      {
+        "__month": "2024-01",
+        "sales": 17608
+      },
+      {
+        "__month": "2024-02",
+        "sales": 16443
+      },
+      {
+        "__month": "2024-03",
+        "sales": 16572
+      },
+      {
+        "__month": "2024-04",
+        "sales": 15119
+      },
+      {
+        "__month": "2024-05",
+        "sales": 19740
+      },
+      {
+        "__month": "2024-06",
+        "sales": 14793
+      },
+      {
+        "__month": "2024-07",
+        "sales": 15524
+      },
+      {
+        "__month": "2024-08",
+        "sales": 17381
+      },
+      {
+        "__month": "2024-09",
+        "sales": 15105
+      },
+      {
+        "__month": "2024-10",
+        "sales": 16521
+      },
+      {
+        "__month": "2024-11",
+        "sales": 15330
+      },
+      {
+        "__month": "2024-12",
+        "sales": 15322
+      },
+      {
+        "__month": "2025-01",
+        "sales": 16032
+      },
+      {
+        "__month": "2025-02",
+        "sales": 20168
+      },
+      {
+        "__month": "2025-03",
+        "sales": 16668
+      },
+      {
+        "__month": "2025-04",
+        "sales": 15395
+      },
+      {
+        "__month": "2025-05",
+        "sales": 17612
+      },
+      {
+        "__month": "2025-06",
+        "sales": 16909
+      },
+      {
+        "__month": "2025-07",
+        "sales": 16938
+      },
+      {
+        "__month": "2025-08",
+        "sales": 15597
+      },
+      {
+        "__month": "2025-09",
+        "sales": 14842
+      },
+      {
+        "__month": "2025-10",
+        "sales": 18695
+      },
+      {
+        "__month": "2025-11",
+        "sales": 17903
+      },
+      {
+        "__month": "2025-12",
+        "sales": 17147
+      },
+      {
+        "__month": "2026-01",
+        "sales": 17912
+      },
+      {
+        "__month": "2026-02",
+        "sales": 16959
+      },
+      {
+        "__month": "2026-03",
+        "sales": 17685
+      },
+      {
+        "__month": "2026-04",
+        "sales": 19196
+      },
+      {
+        "__month": "2026-05",
+        "sales": 16381
+      },
+      {
+        "__month": "2026-06",
+        "sales": 18162
+      },
+      {
+        "__month": "2026-07",
+        "sales": 17124
+      },
+      {
+        "__month": "2026-08",
+        "sales": 18352
+      },
+      {
+        "__month": "2026-09",
+        "sales": 13827
+      },
+      {
+        "__month": "2026-10",
+        "sales": 17425
+      },
+      {
+        "__month": "2026-11",
+        "sales": 16831
+      },
+      {
+        "__month": "2026-12",
+        "sales": 16321
+      },
+      {
+        "__month": "2027-01",
+        "sales": 14227
+      },
+      {
+        "__month": "2027-02",
+        "sales": 13717
+      },
+      {
+        "__month": "2027-03",
+        "sales": 16050
+      },
+      {
+        "__month": "2027-04",
+        "sales": 16676
+      },
+      {
+        "__month": "2027-05",
+        "sales": 17843
+      },
+      {
+        "__month": "2027-06",
+        "sales": 17439
+      },
+      {
+        "__month": "2027-07",
+        "sales": 18234
+      },
+      {
+        "__month": "2027-08",
+        "sales": 16727
+      },
+      {
+        "__month": "2027-09",
+        "sales": 17467
+      },
+      {
+        "__month": "2027-10",
+        "sales": 14049
+      },
+      {
+        "__month": "2027-11",
+        "sales": 17481
+      },
+      {
+        "__month": "2027-12",
+        "sales": 15244
+      },
+      {
+        "__month": "2028-01",
+        "sales": 17534
+      },
+      {
+        "__month": "2028-02",
+        "sales": 16500
+      },
+      {
+        "__month": "2028-03",
+        "sales": 18610
+      },
+      {
+        "__month": "2028-04",
+        "sales": 20387
+      },
+      {
+        "__month": "2028-05",
+        "sales": 17687
+      },
+      {
+        "__month": "2028-06",
+        "sales": 16112
+      },
+      {
+        "__month": "2028-07",
+        "sales": 16019
+      },
+      {
+        "__month": "2028-08",
+        "sales": 19222
+      },
+      {
+        "__month": "2028-09",
+        "sales": 15835
+      },
+      {
+        "__month": "2028-10",
+        "sales": 18493
+      },
+      {
+        "__month": "2028-11",
+        "sales": 3212
+      }
+    ],
+    "by_region": [
+      {
+        "region": "West",
+        "sales": 361383
+      },
+      {
+        "region": "North",
+        "sales": 353025
+      },
+      {
+        "region": "South",
+        "sales": 348516
+      },
+      {
+        "region": "East",
+        "sales": 320296
+      }
+    ],
+    "by_product": [
+      {
+        "product": "Widget A",
+        "sales": 375235
+      },
+      {
+        "product": "Widget B",
+        "sales": 346062
+      },
+      {
+        "product": "Widget C",
+        "sales": 335069
+      },
+      {
+        "product": "Widget D",
+        "sales": 326854
+      }
+    ]
+  },
+  "satisfaction": {
+    "overall": {
+      "mean": 3.0258693590366623,
+      "median": 3.0494802593187016,
+      "count": 2500
+    },
+    "by_month": [
+      {
+        "__month": "2022-01",
+        "avg_satisfaction": 3.2368988456528447
+      },
+      {
+        "__month": "2022-02",
+        "avg_satisfaction": 2.8359778747795668
+      },
+      {
+        "__month": "2022-03",
+        "avg_satisfaction": 3.005684826191227
+      },
+      {
+        "__month": "2022-04",
+        "avg_satisfaction": 3.037594441984591
+      },
+      {
+        "__month": "2022-05",
+        "avg_satisfaction": 3.061472066464805
+      },
+      {
+        "__month": "2022-06",
+        "avg_satisfaction": 2.783945317794776
+      },
+      {
+        "__month": "2022-07",
+        "avg_satisfaction": 3.330666611759731
+      },
+      {
+        "__month": "2022-08",
+        "avg_satisfaction": 2.811757298849817
+      },
+      {
+        "__month": "2022-09",
+        "avg_satisfaction": 3.1916557956962532
+      },
+      {
+        "__month": "2022-10",
+        "avg_satisfaction": 2.8235152994049515
+      },
+      {
+        "__month": "2022-11",
+        "avg_satisfaction": 3.0969346462079583
+      },
+      {
+        "__month": "2022-12",
+        "avg_satisfaction": 2.779661884404245
+      },
+      {
+        "__month": "2023-01",
+        "avg_satisfaction": 2.963216534119543
+      },
+      {
+        "__month": "2023-02",
+        "avg_satisfaction": 3.100645205740347
+      },
+      {
+        "__month": "2023-03",
+        "avg_satisfaction": 3.059371303358192
+      },
+      {
+        "__month": "2023-04",
+        "avg_satisfaction": 2.9302478288272535
+      },
+      {
+        "__month": "2023-05",
+        "avg_satisfaction": 3.152387980933948
+      },
+      {
+        "__month": "2023-06",
+        "avg_satisfaction": 3.215083372849658
+      },
+      {
+        "__month": "2023-07",
+        "avg_satisfaction": 2.9986669582401873
+      },
+      {
+        "__month": "2023-08",
+        "avg_satisfaction": 3.0328241144623402
+      },
+      {
+        "__month": "2023-09",
+        "avg_satisfaction": 2.866980971230879
+      },
+      {
+        "__month": "2023-10",
+        "avg_satisfaction": 2.915009268482749
+      },
+      {
+        "__month": "2023-11",
+        "avg_satisfaction": 2.6660424205231825
+      },
+      {
+        "__month": "2023-12",
+        "avg_satisfaction": 3.080585976752143
+      },
+      {
+        "__month": "2024-01",
+        "avg_satisfaction": 3.2159249001760326
+      },
+      {
+        "__month": "2024-02",
+        "avg_satisfaction": 3.2781913588044675
+      },
+      {
+        "__month": "2024-03",
+        "avg_satisfaction": 3.224242416379473
+      },
+      {
+        "__month": "2024-04",
+        "avg_satisfaction": 3.113687109620226
+      },
+      {
+        "__month": "2024-05",
+        "avg_satisfaction": 3.286479745148409
+      },
+      {
+        "__month": "2024-06",
+        "avg_satisfaction": 3.1843056945802073
+      },
+      {
+        "__month": "2024-07",
+        "avg_satisfaction": 3.1533432770094723
+      },
+      {
+        "__month": "2024-08",
+        "avg_satisfaction": 3.14127521647561
+      },
+      {
+        "__month": "2024-09",
+        "avg_satisfaction": 2.5776431367920174
+      },
+      {
+        "__month": "2024-10",
+        "avg_satisfaction": 3.0689482323599555
+      },
+      {
+        "__month": "2024-11",
+        "avg_satisfaction": 3.442351276561697
+      },
+      {
+        "__month": "2024-12",
+        "avg_satisfaction": 3.055028294423577
+      },
+      {
+        "__month": "2025-01",
+        "avg_satisfaction": 3.1312976250122637
+      },
+      {
+        "__month": "2025-02",
+        "avg_satisfaction": 2.925198681893029
+      },
+      {
+        "__month": "2025-03",
+        "avg_satisfaction": 3.1031770105315557
+      },
+      {
+        "__month": "2025-04",
+        "avg_satisfaction": 2.8152590856197155
+      },
+      {
+        "__month": "2025-05",
+        "avg_satisfaction": 3.3595481893859955
+      },
+      {
+        "__month": "2025-06",
+        "avg_satisfaction": 2.9004501992170777
+      },
+      {
+        "__month": "2025-07",
+        "avg_satisfaction": 2.832880103619892
+      },
+      {
+        "__month": "2025-08",
+        "avg_satisfaction": 3.2130966708234077
+      },
+      {
+        "__month": "2025-09",
+        "avg_satisfaction": 2.9716367036664297
+      },
+      {
+        "__month": "2025-10",
+        "avg_satisfaction": 3.027691071715561
+      },
+      {
+        "__month": "2025-11",
+        "avg_satisfaction": 2.988099830042822
+      },
+      {
+        "__month": "2025-12",
+        "avg_satisfaction": 2.964114187653933
+      },
+      {
+        "__month": "2026-01",
+        "avg_satisfaction": 2.897083484832843
+      },
+      {
+        "__month": "2026-02",
+        "avg_satisfaction": 3.112649380625535
+      },
+      {
+        "__month": "2026-03",
+        "avg_satisfaction": 2.7814860105061707
+      },
+      {
+        "__month": "2026-04",
+        "avg_satisfaction": 3.0215139005353095
+      },
+      {
+        "__month": "2026-05",
+        "avg_satisfaction": 3.0633073277677343
+      },
+      {
+        "__month": "2026-06",
+        "avg_satisfaction": 2.890831678222804
+      },
+      {
+        "__month": "2026-07",
+        "avg_satisfaction": 3.079999683180272
+      },
+      {
+        "__month": "2026-08",
+        "avg_satisfaction": 3.172781533864464
+      },
+      {
+        "__month": "2026-09",
+        "avg_satisfaction": 2.828940807449166
+      },
+      {
+        "__month": "2026-10",
+        "avg_satisfaction": 3.0963171061428776
+      },
+      {
+        "__month": "2026-11",
+        "avg_satisfaction": 3.2226267595775346
+      },
+      {
+        "__month": "2026-12",
+        "avg_satisfaction": 2.8657500253051946
+      },
+      {
+        "__month": "2027-01",
+        "avg_satisfaction": 3.044298326805207
+      },
+      {
+        "__month": "2027-02",
+        "avg_satisfaction": 2.6729487476683316
+      },
+      {
+        "__month": "2027-03",
+        "avg_satisfaction": 3.264675434605738
+      },
+      {
+        "__month": "2027-04",
+        "avg_satisfaction": 3.4185508255868116
+      },
+      {
+        "__month": "2027-05",
+        "avg_satisfaction": 2.7416362618637558
+      },
+      {
+        "__month": "2027-06",
+        "avg_satisfaction": 3.438782007000174
+      },
+      {
+        "__month": "2027-07",
+        "avg_satisfaction": 2.9541187763994676
+      },
+      {
+        "__month": "2027-08",
+        "avg_satisfaction": 2.6614343463502608
+      },
+      {
+        "__month": "2027-09",
+        "avg_satisfaction": 2.595760345585925
+      },
+      {
+        "__month": "2027-10",
+        "avg_satisfaction": 2.8040372742402377
+      },
+      {
+        "__month": "2027-11",
+        "avg_satisfaction": 3.1895966731421876
+      },
+      {
+        "__month": "2027-12",
+        "avg_satisfaction": 2.7615634553195507
+      },
+      {
+        "__month": "2028-01",
+        "avg_satisfaction": 2.8892395784808884
+      },
+      {
+        "__month": "2028-02",
+        "avg_satisfaction": 3.1243780559565106
+      },
+      {
+        "__month": "2028-03",
+        "avg_satisfaction": 3.170998394762589
+      },
+      {
+        "__month": "2028-04",
+        "avg_satisfaction": 2.9527454203664067
+      },
+      {
+        "__month": "2028-05",
+        "avg_satisfaction": 3.158882406578296
+      },
+      {
+        "__month": "2028-06",
+        "avg_satisfaction": 3.2974976403542815
+      },
+      {
+        "__month": "2028-07",
+        "avg_satisfaction": 2.945607384052707
+      },
+      {
+        "__month": "2028-08",
+        "avg_satisfaction": 3.352864352663692
+      },
+      {
+        "__month": "2028-09",
+        "avg_satisfaction": 2.5615933744868173
+      },
+      {
+        "__month": "2028-10",
+        "avg_satisfaction": 3.1492881542621225
+      },
+      {
+        "__month": "2028-11",
+        "avg_satisfaction": 2.613054414269582
+      }
+    ],
+    "by_year": [
+      {
+        "year": 2022,
+        "avg_satisfaction": 3.0006867078325796
+      },
+      {
+        "year": 2023,
+        "avg_satisfaction": 2.9984455610698113
+      },
+      {
+        "year": 2024,
+        "avg_satisfaction": 3.1451083892707716
+      },
+      {
+        "year": 2025,
+        "avg_satisfaction": 3.021246269233992
+      },
+      {
+        "year": 2026,
+        "avg_satisfaction": 3.0020001571250567
+      },
+      {
+        "year": 2027,
+        "avg_satisfaction": 2.9624875085404847
+      },
+      {
+        "year": 2028,
+        "avg_satisfaction": 3.0552995557632734
+      }
+    ],
+    "by_region": [
+      {
+        "region": "East",
+        "avg_satisfaction": 3.06615130793511
+      },
+      {
+        "region": "North",
+        "avg_satisfaction": 3.0416510705093582
+      },
+      {
+        "region": "South",
+        "avg_satisfaction": 3.03486032401017
+      },
+      {
+        "region": "West",
+        "avg_satisfaction": 2.9646008690745496
+      }
+    ]
+  },
+  "demographics": {
+    "age": {
+      "mean": 43.3328,
+      "median": 43.0,
+      "min": 18.0,
+      "max": 69.0,
+      "count": 2500
+    },
+    "gender": {
+      "distribution": [
+        {
+          "gender": "Female",
+          "count": 1256,
+          "percent": 50.239999999999995
+        },
+        {
+          "gender": "Male",
+          "count": 1244,
+          "percent": 49.76
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+numpy
+pandas
+plotly
+python-dotenv
+streamlit
+tiktoken
